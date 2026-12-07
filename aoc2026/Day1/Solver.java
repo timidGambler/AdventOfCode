@@ -10,19 +10,19 @@ import aoc2026.util.Test;
 public class Solver {
     public static void main(String[] args)
     {
-        // boolean working = true;
-        // working &= aoc2026.util.Test.test("example", "186276", part1("example.txt"));
-        // System.out.println("******");
-
-        // if (working && args.length > 0)
-        //     System.out.println(String.format("Ans: %s", part1(args[0])));
-
         boolean working = true;
-        working &= aoc2026.util.Test.test("example", "193050", part2("example.txt"));
+        working &= aoc2026.util.Test.test("example", "186276", part1("example.txt"));
         System.out.println("******");
 
         if (working && args.length > 0)
-            System.out.println(String.format("Ans: %s", part2(args[0])));
+            System.out.println(String.format("Ans: %s", part1(args[0])));
+
+        // boolean working = true;
+        // working &= aoc2026.util.Test.test("example", "193050", part2("example.txt"));
+        // System.out.println("******");
+
+        // if (working && args.length > 0)
+        //     System.out.println(String.format("Ans: %s", part2(args[0])));
     }
 
     static String part1(String name) { return part1(name, false); }
